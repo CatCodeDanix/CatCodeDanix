@@ -1,5 +1,5 @@
-# 💫 About Me:
-Fullstack developer with a focus on building scalable applications from front to back. Passionate about crafting efficient solutions, delivering clean code, and turning ideas into reliable products.
+#  Hi there, I'm Danial...
+A fullstack developer with a focus on building scalable applications from front to back. Passionate about crafting efficient solutions, delivering clean code, and turning ideas into reliable products.
 
 
 # 💻 Tech Stack:
