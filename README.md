@@ -19,7 +19,7 @@
   ### ⚡ Technical Matrix
   
   <p align="center">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind,nodejs,express,mongodb,supabase,cloudflare,git,vite,bun,python,md" alt="Tech Stack Icons" />
+    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind,nodejs,express,mongodb,supabase,cloudflare,git,vite,bun,python" alt="Tech Stack Icons" />
   </p>
 
 </div>
