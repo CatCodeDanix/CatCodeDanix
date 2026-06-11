@@ -29,7 +29,3 @@
 ### 🧠 Engineering Philosophy & Focus
 
 I merge technical execution with structural foresight, writing strict design specifications to build scalable, deterministic codebases. Coming from a clinical healthcare background, I specialize in auditing complex logic gaps and translating highly regulated domain logic into resilient software architecture.
-
-*   **Current Endeavor:** Architecting mobile health applications and completing my master's thesis on patient care technologies.
-*   **Deep Dives:** Technical SEO engineering, high-performance WebGL visualizations, and real-time streaming architectures.
-*   **In the Weeds:** When I'm not writing TypeScript, I enjoy troubleshooting DirectX and native Windows audio configurations in Wine/CrossOver to get retro video games running smoothly on macOS. I also spend time exploring Arabic Pop music and translating intricate track lyrics.
